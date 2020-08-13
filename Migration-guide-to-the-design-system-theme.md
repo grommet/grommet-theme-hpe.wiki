@@ -11,9 +11,12 @@ In case you are planning an upgrade from an existing HPE theme to the design-sys
     1. Field state treatments
     1. Label, help, info, error, and input spacing
 
+1. Buttons
+
 1. RadioButton
     1. When using RadioButtonGroup, gap between radio button options has been removed.
 
 1. Anchor component
 
 1. Tabs
+
