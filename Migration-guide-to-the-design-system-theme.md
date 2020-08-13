@@ -18,6 +18,7 @@ In case you are planning an upgrade from an existing HPE theme to the design-sys
     1. Disabled button styling: all buttons types receive the same disabled styling— a border of `border-weak`, label color of `text-weak`, and opacity of 1.0. Previously, buttons had a lowered opacity with no changes to the button's color.
 
 All button styling will be automatically applied upon adopting the new theme, but adjustments may need to be made for the usage of button types within an application. 
+
     1. `Default buttons` should be the most frequently used button type.
     1. `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
     1. `Primary buttons` should appear only once per application screen and serve as the primary call-to-action.
