@@ -29,11 +29,12 @@ In case you are planning an upgrade from an existing HPE theme to the design-sys
     - To meet color contrast accessibility requirements, `primary` buttons use `text-strong` as the label color.
 
 ### Usage notes
+
+All button styling will be applied automatically upon adopting the new version of the theme, but users should confirm that their usage of each button type aligns with the below described guidance.
+
 - **Default buttons** should be the most frequently used button type.
 - **Secondary buttons (new!):** The `secondary` prop did not exist at the time of grommet-theme-hpe 1.0.0. Secondary buttons have a `green` border by default and no background fill (reminiscent of the previous default button). `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
 - **Primary buttons** should appear only once per page and serve as the primary call-to-action.
-
-All button styling will be applied automatically upon adopting the new version of the theme, but users should confirm that their usage of each button type aligns with the above described guidance.
 
 ## RadioButton
 1. When using RadioButtonGroup, gap between radio button options has been removed.
