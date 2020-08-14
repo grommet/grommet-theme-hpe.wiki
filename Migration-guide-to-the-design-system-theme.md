@@ -12,6 +12,7 @@ In case you are planning an upgrade from an existing HPE theme to the design-sys
     1. Label, help, info, error, and input spacing
 
 1. Buttons
+<We should separate the breaking changes with the new features, and add descriptions like "previous default buttons will now need to be changed to secondary buttons" >
     1. **Default button** has no background color or border by default. It receives a hover treatment where the background fill is `active-background`. This differs from prior treatment where default buttons had a border of color `brand` by default with no background color. `Default buttons` should be the most frequently used button type.
     1. **Secondary buttons (new!):** The `secondary` prop did not exist at the time of grommet-theme-hpe 1.0.0. Secondary buttons have a `green` border by default and no background fill (reminiscent of the previous default button). `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
     1. **Primary buttons** should appear only once per page and serve as the primary call-to-action.
