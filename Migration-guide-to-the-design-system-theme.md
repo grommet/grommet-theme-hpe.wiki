@@ -10,6 +10,8 @@ In case you are planning an upgrade from an existing HPE theme to the design-sys
 
 ## FormField
 
+Below are breaking style changes. These will automatically be applied upon adopting the new theme. No action needed.
+
 - **Label**:
    - color: `text-strong`
    - weight: `500`
