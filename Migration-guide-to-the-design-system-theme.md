@@ -6,10 +6,32 @@ In case you are planning an upgrade from an existing HPE theme to the design-sys
 
 ## Colors deprecation - <list all colors (new/old) >
 
-## Forms and FormField
-1. Label, help, info, error, and placeholder text treatments
-1. Field state treatments
-1. Label, help, info, error, and input spacing
+## Forms
+
+## FormField
+
+- **Label**:
+   - color: `text-strong`
+   - weight: `500`
+   - margin: `none`
+- **Help, info, and error text**:
+   - color: `text-strong`
+   - margin: `none`
+- **Content (container surrounding FormField input)**:
+   - margin: `{ vertical: 'xsmall' }`
+   - pad: `{ vertical: 'xsmall' }`
+- **Border**:
+   - default color: `border`
+   - on error: `border-strong`
+- **Error state**:
+   - border color: `border-strong`
+   - background color: `validation-critical`
+- **Disabled state**:
+   - background color: `undefined`
+   - label color: `text-weak`
+- **Focus state**:
+   - border color: `border-strong`
+   - teal focus outline around input
 
 ## Button
 
