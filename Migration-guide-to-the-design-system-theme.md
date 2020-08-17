@@ -107,7 +107,7 @@ Anchor is intended to be align closely with a conventional HTML anchor and be us
    - border color: `border-weak`
    - Previously, opacity was affected instead of changing color
 
-## TextInput
+## TextArea and TextInput
 
 - **Value:**
    - weight: 400 (previously 500)
