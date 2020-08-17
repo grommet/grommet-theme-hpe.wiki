@@ -77,6 +77,18 @@ All button styling will be applied automatically upon adopting the new version o
 
 Anchor is intended to be align closely with a conventional HTML anchor and be used within blocks of text. If no underline is desired, or the anchor is representing an action, use `Button` instead.
 
+## Menu
+
+- **Icon:**
+   - color: `text-strong` (previously `control`)
+- **Label:**
+   - weight: `bold` (previously default font-weight)
+- **Hover state of menu button:**
+   - background color: `active-background` (previously no background color)
+- **Menu button/item dimensions:**
+   - padding: { horizontal: '12px', vertical: '6px' } (previously 12px all sides)
+   - border-radius: 4px (previously 8px)
+
 ## Tabs
 
 - **Tab** has pad small on all sides as opposed to just horizontal
