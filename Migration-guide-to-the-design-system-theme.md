@@ -13,8 +13,8 @@ In case you are planning an upgrade from an existing HPE theme to the design-sys
 Below are breaking style changes. These will automatically be applied upon adopting the new theme. No action needed.
 
 - **Label**:
-   - color: `text-strong`
-   - weight: `500`
+   - color: `text-strong` (previously `text`)
+   - weight: `500` (previously default font-weight)
    - margin: `none`
 - **Help, info, and error text**:
    - color: `text-strong` (previously `text-xweak`)
