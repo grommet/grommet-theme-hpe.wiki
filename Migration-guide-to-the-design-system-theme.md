@@ -17,23 +17,24 @@ Below are breaking style changes. These will automatically be applied upon adopt
    - weight: `500`
    - margin: `none`
 - **Help, info, and error text**:
-   - color: `text-strong`
+   - color: `text-strong` (previously `text-xweak`)
    - margin: `none`
 - **Content (container surrounding FormField input)**:
    - margin: `{ vertical: 'xsmall' }`
    - pad: `{ vertical: 'xsmall' }`
+   - previously formField.content did not exist
 - **Border**:
    - default color: `border`
    - on error: `border-strong`
 - **Error state**:
-   - border color: `border-strong`
-   - background color: `validation-critical`
+   - border color: `border-strong` (previously `status-error`)
+   - background color: `validation-critical` (previously no background color)
 - **Disabled state**:
-   - background color: `undefined`
+   - background color: `undefined` (previously grey background)
    - label color: `text-weak`
 - **Focus state**:
-   - border color: `border-strong`
-   - teal focus outline around input
+   - border color: `border-strong` (previously `teal`)
+   - teal focus outline around input (previously not present, only border color changed)
 
 ## Button
 
@@ -67,3 +68,20 @@ All button styling will be applied automatically upon adopting the new version o
 
 ## Tabs
 
+- **Tab** has pad small on all sides as opposed to just horizontal
+- **Label:**
+   - color: `text-strong` (previously `text-weak`)
+   - weight: `bold` (previously default)
+- **Border:**
+   - bottom border expands to fill width of box not occupied by Tabs
+- **Active state:**
+   - background color: `background-contrast` (previously no background color)
+   - label color: `text`
+- **Hover state:**
+   - background color: `background-contrast` (previously no background color)
+   - border color: remains as `border`
+   - label color: `text` (previously became darker)
+- **Disabled state:**
+   - label color: `text-weak`
+   - border color: `border-weak`
+   - Previously, opacity was affected instead of changing color
