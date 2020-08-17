@@ -64,7 +64,7 @@ All button styling will be applied automatically upon adopting the new version o
 ## RadioButton
 1. When using RadioButtonGroup, gap between radio button options has been removed.
 
-## Anchor component
+## Anchor
 
 - **Text-decoration:**
    - Underline by default and on hover (previously, no underline by default or on hover)
