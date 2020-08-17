@@ -108,3 +108,17 @@ Anchor is intended to be align closely with a conventional HTML anchor and be us
    - label color: `text-weak`
    - border color: `border-weak`
    - Previously, opacity was affected instead of changing color
+
+## TextInput
+
+- **Value:**
+   - weight: 400 (previously 500)
+- **Padding:** {horizontal: 'small', vertical: 'xsmall' } (previously small on all sides)
+- **Placeholder text:**
+   - color: `text-weak` (previously was not being applied)
+- **Disabled state:**
+   - text color: `text-weak`
+   - border color: `border-weak`
+   - Previously, opacity was affected instead of changing color
+- **Border:**
+   - `border` color is now a defined color that is a darker grey than the previous border color
