@@ -66,8 +66,6 @@ All button styling will be applied automatically upon adopting the new version o
 
 ## Anchor component
 
-### Breaking changes
-
 - **Text-decoration:**
    - Underline by default and on hover (previously, no underline by default or on hover)
 - **Font-weight:**
