@@ -48,6 +48,31 @@ All button styling will be applied automatically upon adopting the new version o
 - **Secondary buttons (new!):** The `secondary` prop did not exist at the time of grommet-theme-hpe 1.0.0. Secondary buttons have a `green` border by default and no background fill (reminiscent of the previous default button). `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
 - **Primary buttons** should appear only once per page and serve as the primary call-to-action.
 
+## CheckBox
+
+- **Border:**
+   - color: `border` (previously a lighter grey)
+   - width: 1px (previously 2px)
+   - border-radius: 2px (previously 4px)
+- **Gap between check and label:** `small` (previously `medium`)
+- **Padding around check and label:**
+   - horizontal: 12px (previously none)
+   - vertical: 6px (previously none)
+- **Hover state:**
+   - background color (of entire container surrounding checkbox and label): `background-contrast` (previously no hover background)
+- **Checked state:**
+   - icon: new icon is thinner stroke than previous icon
+   - background color: `green` (previously no background color)
+   - border: none (previously black)
+- **Toggle:**
+   - Knob:
+      - border color: `border` (previously none)
+      - border size: 1px (previously 2px)
+      - elevation: `small` (previously none)
+      - background color when checked: `background` (previously `background` color from inverted theme mode)
+   - Unchecked:
+      - background color: `background` (previously a lighter grey)
+
 ## Forms
 
 ## FormField
