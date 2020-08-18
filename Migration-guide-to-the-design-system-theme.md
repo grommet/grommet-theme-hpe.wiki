@@ -12,6 +12,41 @@ Once updating your theme to the new HPE design-system theme, references to the o
 We've created a [color migration guide](https://github.com/grommet/grommet-theme-hpe/blob/feat/interim/src/js/v2migration.js) that will instruct you on the removal of the colors with interim color fill out to avoid immediate breaking changes.
 For the new list of the HPE branded colors check out the [design-system Color page](https://design-system.hpe.design/foundation/color#background-colors).
 
+## Anchor
+
+- **Text-decoration:**
+   - Underline by default and on hover (previously, no underline by default or on hover)
+- **Font-weight:**
+   - Default font-weight (previously bold)
+
+### Usage notes
+
+Anchor is intended to align closely with a conventional HTML anchor and be used within blocks of text. If no underline is desired, or the anchor is representing an action, use `Button` instead.
+
+## Button
+
+### Breaking changes
+- **Default buttons** have no background color or border by default. Previous default buttons should now be changed to `secondary` buttons if `green` border is intended.
+- **Primary buttons** use `green` as background fill instead of `brand`.
+- **Active button styling:** 
+    - All button types receive the same active styling which is a background fill of `background-contrast`. Previously, active buttons retained their `brand` colored border.
+- **Disabled button styling:** 
+    - Primary and secondary buttons types receive identical disabled styling— a border of `border-weak`, label color of `text-weak`, and opacity of 1.0.
+    - Default buttons have no border, a label color of `text-weak`, and an opacity of 1.0.
+    - Previously, buttons had a lowered opacity with no changes to the button's color.
+- **Hover styling:** 
+    - Border of the button expands inward as opposed to outwards.
+- **Label color:** 
+    - Default and secondary buttons use `text` as the label color.
+    - To meet color contrast accessibility requirements, `primary` buttons use `text-strong` as the label color.
+
+### Usage notes
+
+All button styling will be applied automatically upon adopting the new version of the theme, but users should confirm that their usage of each button type aligns with the below described guidance.
+
+- **Default buttons** should be the most frequently used button type.
+- **Secondary buttons (new!):** The `secondary` prop did not exist at the time of grommet-theme-hpe 1.0.0. Secondary buttons have a `green` border by default and no background fill (reminiscent of the previous default button). `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
+- **Primary buttons** should appear only once per page and serve as the primary call-to-action.
 
 ## Forms
 
@@ -43,45 +78,6 @@ Below are breaking style changes. These will automatically be applied upon adopt
    - border color: `border-strong` (previously `teal`)
    - teal focus outline around input (previously not present, only border color changed)
 
-## Button
-
-### Breaking changes
-- **Default buttons** have no background color or border by default. Previous default buttons should now be changed to `secondary` buttons if `green` border is intended.
-- **Primary buttons** use `green` as background fill instead of `brand`.
-- **Active button styling:** 
-    - All button types receive the same active styling which is a background fill of `background-contrast`. Previously, active buttons retained their `brand` colored border.
-- **Disabled button styling:** 
-    - Primary and secondary buttons types receive identical disabled styling— a border of `border-weak`, label color of `text-weak`, and opacity of 1.0.
-    - Default buttons have no border, a label color of `text-weak`, and an opacity of 1.0.
-    - Previously, buttons had a lowered opacity with no changes to the button's color.
-- **Hover styling:** 
-    - Border of the button expands inward as opposed to outwards.
-- **Label color:** 
-    - Default and secondary buttons use `text` as the label color.
-    - To meet color contrast accessibility requirements, `primary` buttons use `text-strong` as the label color.
-
-### Usage notes
-
-All button styling will be applied automatically upon adopting the new version of the theme, but users should confirm that their usage of each button type aligns with the below described guidance.
-
-- **Default buttons** should be the most frequently used button type.
-- **Secondary buttons (new!):** The `secondary` prop did not exist at the time of grommet-theme-hpe 1.0.0. Secondary buttons have a `green` border by default and no background fill (reminiscent of the previous default button). `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
-- **Primary buttons** should appear only once per page and serve as the primary call-to-action.
-
-## RadioButton
-1. When using RadioButtonGroup, gap between radio button options has been removed.
-
-## Anchor
-
-- **Text-decoration:**
-   - Underline by default and on hover (previously, no underline by default or on hover)
-- **Font-weight:**
-   - Default font-weight (previously bold)
-
-### Usage notes
-
-Anchor is intended to align closely with a conventional HTML anchor and be used within blocks of text. If no underline is desired, or the anchor is representing an action, use `Button` instead.
-
 ## Menu
 
 - **Icon:**
@@ -93,6 +89,10 @@ Anchor is intended to align closely with a conventional HTML anchor and be used 
 - **Menu button/item dimensions:**
    - padding: { horizontal: '12px', vertical: '6px' } (previously 12px all sides)
    - border-radius: 4px (previously 8px)
+
+
+## RadioButton
+1. When using RadioButtonGroup, gap between radio button options has been removed.
 
 ## Tabs
 
