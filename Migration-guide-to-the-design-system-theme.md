@@ -12,6 +12,15 @@ Once updating your theme to the new HPE design-system theme, references to the o
 We've created a [color migration guide](https://github.com/grommet/grommet-theme-hpe/blob/feat/interim/src/js/v2migration.js) that will instruct you on the removal of the colors with interim color fill out to avoid immediate breaking changes.
 For the new list of the HPE branded colors check out the [design-system Color page](https://design-system.hpe.design/foundation/color#background-colors).
 
+## Accordion
+
+- **Border**:
+   - appears between all panels and on top of first panel (previously did not appear on top of first panel)
+- **Heading** (refers to text on Accordion panel):
+   - margin: { vertical: 'medium', horizontal: 'small' } (previously had large vertical margin and no horizontal margin)
+- **Hover state:**
+   - Heading text color: `text` (previously became a lighter color)
+
 ## Anchor
 
 - **Text-decoration:**
