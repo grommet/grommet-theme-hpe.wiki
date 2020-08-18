@@ -148,7 +148,7 @@ Below are breaking style changes. These will automatically be applied upon adopt
    - border color: `border-weak`
    - Previously, opacity was affected instead of changing color
 
-## TextArea and TextInput
+## TextArea, TextInput, and MaskedInput
 
 - **Value:**
    - weight: 400 (previously 500)
