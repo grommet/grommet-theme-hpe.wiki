@@ -2,9 +2,16 @@ Welcome to the Design-System theme Migration guide!
 
 Thank you for choosing HPE design-system theme, the theme includes the latest and greatest from HPE Brand the Experience Design Studio.
 
-In case you are planning an upgrade from an existing HPE theme to the design-system theme, the following should help achieve a smoother migration:
+In case you are planning an upgrade from an existing HPE theme (^1.0.0) to the design-system theme (^2.0.0 or stable), the following should help achieve a smoother migration:
 
-## Colors deprecation - <list all colors (new/old) >
+## Colors deprecation
+The new design-system theme has adapted the new HPE brand certified colors which resulted in deprecation of the previous color approach. 
+
+Once updating your theme to the new HPE design-system theme, references to the old color definitions such as `accent-*` or `natural-*` may break the application, it should be easy to fix as you simply need to change the color references on your application to the updated colors.
+
+We've created a [color migration guide](https://github.com/grommet/grommet-theme-hpe/blob/feat/interim/src/js/v2migration.js) that will instruct you on the removal of the colors with interim color fill out to avoid immediate breaking changes.
+For the new list of the HPE branded colors check out the [design-system Color page](https://design-system.hpe.design/foundation/color#background-colors).
+
 
 ## Forms
 
