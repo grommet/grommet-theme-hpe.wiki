@@ -80,7 +80,7 @@ All button styling will be applied automatically upon adopting the new version o
 
 ### Usage notes
 
-Anchor is intended to be align closely with a conventional HTML anchor and be used within blocks of text. If no underline is desired, or the anchor is representing an action, use `Button` instead.
+Anchor is intended to align closely with a conventional HTML anchor and be used within blocks of text. If no underline is desired, or the anchor is representing an action, use `Button` instead.
 
 ## Menu
 
