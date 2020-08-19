@@ -166,3 +166,7 @@ Below are breaking style changes. These will automatically be applied upon adopt
    - Previously, opacity was affected instead of changing color
 - **Border:**
    - `border` color is now a defined color that is a darker grey than the previous border color
+
+## New Features 
+
+Below are some new release style changes.
