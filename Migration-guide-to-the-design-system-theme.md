@@ -148,6 +148,11 @@ Below are breaking style changes. These will automatically be applied upon adopt
    - border color: `border-weak`
    - Previously, opacity was affected instead of changing color
 
+## Select
+- **Icon Direction:**
+  - Select Closed: FormDown
+  - Select Open: FormUp (previously FormDown)
+
 ## TextArea, TextInput, and MaskedInput
 
 - **Value:**
