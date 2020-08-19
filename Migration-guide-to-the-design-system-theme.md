@@ -57,7 +57,7 @@ All button styling will be applied automatically upon adopting the new version o
 - **Secondary buttons (new!):** The `secondary` prop did not exist at the time of grommet-theme-hpe 1.0.0. Secondary buttons have a `green` border by default and no background fill (reminiscent of the previous default button). `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
 - **Primary buttons** should appear only once per page and serve as the primary call-to-action.
 
-## CheckBox
+## CheckBox, ## CheckBoxGroup
 
 - **Border:**
    - color: `border` (previously a lighter grey)
@@ -170,3 +170,14 @@ Below are breaking style changes. These will automatically be applied upon adopt
 ## New Features 
 
 Below are some new release style changes.
+
+## CheckBoxGroup 
+
+CheckBoxGroup was recently added as a new component. This should be used when the user needs to select one or more options from a set of options. 
+
+## DateInput 
+
+DateInput was recently added for users to have a better experience selecting a date or range of dates from a Calendar 
+
+- **Calendar Icon:**
+   - Icon Size: small
