@@ -169,7 +169,7 @@ Below are breaking style changes. These will automatically be applied upon adopt
 
 ## New Features 
 
-Below are some new release style changes.
+Below are some new release of new components as well as their style changes.
 
 ## CheckBoxGroup 
 
