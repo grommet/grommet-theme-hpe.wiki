@@ -126,6 +126,24 @@ Below are breaking style changes. These will automatically be applied upon adopt
 
 
 ## RadioButton
+- **Border:**
+   - color: `border` (previously `control`)
+   - width: `xsmall`(previously not set)
+- **Check:**
+   - color: `selected-background` (previously `text-strong`)
+   - background: `background-front` (previously not set)
+- **Color:**
+   -color: `selected-background` (previously `text-strong`)
+- **Hover state:**
+   - background color (of entire container surrounding checkbox and label): `background-contrast` (previously black hover on border of radiobutton)
+- **Gap:**
+  -gap: `xsmall` (previously medium 24px)
+- **Width:**
+  -width: `auto` (previously not set)
+- **Padding:**
+  -pad-vertical:`theme.global.edgeSize.xxsmall`  3px (previously not set)
+  -pad-horizontal:`theme.global.edgeSize.xsmall` 6px (previously not set)
+
 1. When using RadioButtonGroup, gap between radio button options has been removed.
 
 ## Tabs
