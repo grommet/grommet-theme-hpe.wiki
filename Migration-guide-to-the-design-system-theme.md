@@ -82,8 +82,6 @@ All button styling will be applied automatically upon adopting the new version o
    - Unchecked:
       - background color: `background` (previously a lighter grey)
 
-## Forms
-
 ## FormField
 
 Below are breaking style changes. These will automatically be applied upon adopting the new theme. No action needed.
