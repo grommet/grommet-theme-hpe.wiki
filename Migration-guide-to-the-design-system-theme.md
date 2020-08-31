@@ -2,9 +2,11 @@ Welcome to the Design-System theme Migration guide!
 
 Thank you for choosing HPE design-system theme, the theme includes the latest and greatest from HPE Brand the Experience Design Studio.
 
-In case you are planning an upgrade from an existing HPE theme (^1.0.0) to the design-system theme (^2.0.0 or stable), the following should help achieve a smoother migration:
+In case you are planning an upgrade from an existing HPE theme (^1.0.0) to the design-system theme (^2.0.0 or stable), the following should help achieve a smoother migration.
 
-## Colors deprecation
+# Components & Utils with Breaking Changes
+
+## Colors
 The new design-system theme has adapted the new HPE brand certified colors which resulted in deprecation of the previous color approach. 
 
 Once updating your theme to the new HPE design-system theme, references to the old color definitions such as `accent-*` or `natural-*` may break the application, it should be easy to fix as you simply need to change the color references on your application to the updated colors.
@@ -12,25 +14,9 @@ Once updating your theme to the new HPE design-system theme, references to the o
 We've created a [color migration guide](https://github.com/grommet/grommet-theme-hpe/blob/feat/interim/src/js/v2migration.js) that will instruct you on the removal of the colors with interim color fill out to avoid immediate breaking changes.
 For the new list of the HPE branded colors check out the [design-system Color page](https://design-system.hpe.design/foundation/color#background-colors).
 
-## Accordion
+Please be mindful that fundamentally, the colors should be automatically derived from the usage of the right components and the design-system theme, so in most cases, you are not supposed to mention colors explicitly (such as 'blue', 'red'...) Use cases you would need to mention colors will be `graph-0` , `graph-1`, `control` , `brand`. Explicit color names like `blue` and `teal` will be used more for marketing content and not for a consistent looking application.
+Replacing the references of `accent-1` color, shouldn't be for an explicit color such as `teal` or `purple`, the replacement should be the context of the usage,`graph-0`, `control`, etc.
 
-- **Border**:
-   - appears between all panels and on top of first panel (previously did not appear on top of first panel)
-- **Heading** (refers to text on Accordion panel):
-   - margin: { vertical: 'medium', horizontal: 'small' } (previously had large vertical margin and no horizontal margin)
-- **Hover state:**
-   - Heading text color: `text` (previously became a lighter color)
-
-## Anchor
-
-- **Text-decoration:**
-   - Underline by default and on hover (previously, no underline by default or on hover)
-- **Font-weight:**
-   - Default font-weight (previously bold)
-
-### Usage notes
-
-Anchor is intended to align closely with a conventional HTML anchor and be used within blocks of text. If no underline is desired, or the anchor is representing an action, use `Button` instead.
 
 ## Button
 
@@ -56,6 +42,31 @@ All button styling will be applied automatically upon adopting the new version o
 - **Default buttons** should be the most frequently used button type.
 - **Secondary buttons (new!):** The `secondary` prop did not exist at the time of grommet-theme-hpe 1.0.0. Secondary buttons have a `green` border by default and no background fill (reminiscent of the previous default button). `Secondary buttons` should be used alongside a primary button. When the primary button is the main call-to-action but additional options are needed, use a secondary button as a supporting option.
 - **Primary buttons** should appear only once per page and serve as the primary call-to-action.
+
+## Anchor
+
+- **Text-decoration:**
+   - Underline by default and on hover (previously, no underline by default or on hover)
+- **Font-weight:**
+   - Default font-weight (previously bold)
+
+
+# Components with Style Changes
+
+## Accordion
+
+- **Border**:
+   - appears between all panels and on top of first panel (previously did not appear on top of first panel)
+- **Heading** (refers to text on Accordion panel):
+   - margin: { vertical: 'medium', horizontal: 'small' } (previously had large vertical margin and no horizontal margin)
+- **Hover state:**
+   - Heading text color: `text` (previously became a lighter color)
+
+
+### Usage notes
+
+Anchor is intended to align closely with a conventional HTML anchor and be used within blocks of text. If no underline is desired, or the anchor is representing an action, use `Button` instead.
+
 
 ## CheckBox, CheckBoxGroup
 
