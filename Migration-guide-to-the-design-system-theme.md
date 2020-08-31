@@ -14,11 +14,12 @@ Once updating your theme to the new HPE design-system theme, references to the o
 We've created a [color migration guide](https://github.com/grommet/grommet-theme-hpe/blob/feat/interim/src/js/v2migration.js) that will instruct you on the removal of the colors with interim color fill out to avoid immediate breaking changes.
 For the new list of the HPE branded colors check out the [design-system Color page](https://design-system.hpe.design/foundation/color#background-colors).
 
-Please be mindful that fundamentally, the colors should be automatically derived from the usage of the right components and the design-system theme, so in most cases, you are not supposed to mention colors explicitly (such as 'blue', 'red'...) Use cases you would need to mention colors will be `graph-0` , `graph-1`, `control` , `brand`. Explicit color names like `blue` and `teal` will be used more for marketing content and not for a consistent looking application.
+Please be mindful that fundamentally, the colors should be automatically derived from the usage of the right components and the design-system theme, so in most cases, you are not supposed to mention colors explicitly (such as 'blue', 'red'...) Use cases you would need to mention colors will be `graph-0`, `graph-1`, `control` and `brand`. Explicit color names like `blue` and `teal` will be used more for marketing content and not for a consistent looking application.
 Replacing the references of `accent-1` color, shouldn't be for an explicit color such as `teal` or `purple`, the replacement should be the context of the usage,`graph-0`, `control`, etc.
 
 
 ## Button
+The theme is now offering three types of Buttons: Default, Secondary, Primary. Learn more about the new [Button concept](https://design-system.hpe.design/components/button) of the Design-System.
 
 ### Breaking changes
 - **Default buttons** have no background color or border by default. Previous default buttons should now be changed to `secondary` buttons if `green` border is intended.
@@ -44,6 +45,8 @@ All button styling will be applied automatically upon adopting the new version o
 - **Primary buttons** should appear only once per page and serve as the primary call-to-action.
 
 ## Anchor
+The Anchor style had changed to always show the underline decoration. 
+Please be mindful that Anchors that may not have been used in the right context (inside tables or headers) may look different than expected.
 
 - **Text-decoration:**
    - Underline by default and on hover (previously, no underline by default or on hover)
@@ -95,7 +98,7 @@ Anchor is intended to align closely with a conventional HTML anchor and be used 
 
 ## FormField
 
-Below are breaking style changes. These will automatically be applied upon adopting the new theme. No action needed.
+Below are style changes on FormField. These will automatically be applied upon adopting the new theme. No action needed.
 
 - **Label**:
    - color: `text-strong` (previously `text`)
