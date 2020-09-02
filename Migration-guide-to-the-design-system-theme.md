@@ -1,6 +1,6 @@
 Welcome to the Design-System theme Migration guide!
 
-Thank you for choosing HPE design-system theme, the theme includes the latest and greatest from HPE Brand the Experience Design Studio.
+Thank you for choosing HPE design-system theme, the theme includes the latest and greatest from HPE Brand and the Experience Design Studio.
 
 In case you are planning an upgrade from an existing HPE theme (^1.0.0) to the design-system theme (^2.0.0 or stable), the following should help achieve a smoother migration.
 
@@ -9,12 +9,12 @@ In case you are planning an upgrade from an existing HPE theme (^1.0.0) to the d
 ## Colors
 The new design-system theme has adapted the new HPE brand certified colors which resulted in deprecation of the previous color approach. 
 
-Once updating your theme to the new HPE design-system theme, references to the old color definitions such as `accent-*` or `natural-*` may break the application, it should be easy to fix as you simply need to change the color references on your application to the updated colors.
+Once updating your theme to the new HPE design-system theme, references to the old color definitions such as `accent-*` or `natural-*` will result in undefined color results, it should be easy to fix as you simply need to change the color references on your application to the updated colors.
 
-We've created a [color migration guide](https://github.com/grommet/grommet-theme-hpe/blob/feat/interim/src/js/v2migration.js) that will instruct you on the removal of the colors with interim color fill out to avoid immediate breaking changes.
+We've created a [color migration guide](https://github.com/grommet/grommet-theme-hpe/blob/feat/interim/src/js/v2migration.js) that will instruct you on preserving your existing color names, so as not to break your application.  However, the main goal is to migrate your color names to the new Design System.
 For the new list of the HPE branded colors check out the [design-system Color page](https://design-system.hpe.design/foundation/color#background-colors).
 
-Please be mindful that fundamentally, the colors should be automatically derived from the usage of the right components and the design-system theme, so in most cases, you are not supposed to mention colors explicitly (such as 'blue', 'red'...) Use cases you would need to mention colors will be `graph-0`, `graph-1`, `control` and `brand`. Explicit color names like `blue` and `teal` will be used more for marketing content and not for a consistent looking application.
+Please be mindful that fundamentally, the colors should be automatically derived from the usage of the right components and the design-system theme, so in most cases, you are not supposed to mention colors explicitly (such as 'blue', 'red'...) Use cases you would need to mention colors will be `graph-0`, `graph-1`, `control`, and `brand`. Explicit color names like `blue` and `teal` will be used more for marketing content and not for a consistent looking application.
 Replacing the references of `accent-1` color, shouldn't be for an explicit color such as `teal` or `purple`, the replacement should be the context of the usage,`graph-0`, `control`, etc.
 
 
