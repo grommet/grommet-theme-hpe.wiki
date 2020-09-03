@@ -20,6 +20,7 @@ Replacing the references of `accent-1` color, shouldn't be for an explicit color
 
 ## Button
 The theme is now offering three types of Buttons: Default, Secondary, Primary. Learn more about the new [Button concept](https://design-system.hpe.design/components/button) of the Design-System.
+Note: There is no longer a need in using the `plain` Button, the default Button behavior should cover the `plain` use case.
 
 ### Breaking changes
 - **Default buttons** have no background color or border by default. Previous default buttons should now be changed to `secondary` buttons if `green` border is intended.
