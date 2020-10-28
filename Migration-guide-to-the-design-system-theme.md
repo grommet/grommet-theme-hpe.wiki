@@ -118,6 +118,7 @@ Below are style changes on FormField. These will automatically be applied upon a
 - **Error state**:
    - border color: `border-strong` (previously `status-error`)
    - background color: `validation-critical` (previously no background color)
+   - icon: `CircleAlert` icon will appear next to the error message.
 - **Disabled state**:
    - background color: `undefined` (previously grey background)
    - label color: `text-weak`
