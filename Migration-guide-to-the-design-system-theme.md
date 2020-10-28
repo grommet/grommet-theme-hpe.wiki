@@ -145,6 +145,8 @@ Below are style changes on FormField. These will automatically be applied upon a
 - **Check:**
    - color: `selected-background` (previously `text-strong`)
    - background: `background-front` (previously not set)
+   - **Check Size:**
+      - radioButton.icons.circle: `<circle cx="12" cy="12" r="8" />` (is now a larger circle, previously used Grommet's default which is `<circle cx="12" cy="12" r="6" />`)
 - **Color:**
    - color: `selected-background` (previously `text-strong`)
 - **Hover state:**
