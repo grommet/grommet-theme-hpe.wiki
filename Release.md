@@ -29,5 +29,5 @@ Confirm the release was successful by the following:
 1. Confirm the latest version is available on CodeSandbox (https://codesandbox.io/s/m7mml8l0zj) (change version manually in package.json if it doesn’t show up in the dropdown). The confirmation could be done by running a code that is only relevant for this release on the code sandbox and see it works as expected.
 
 ## Last Steps
-1. Go to grommet and update the theme dependency. make sure the theme displays well on storybook "All" story.
-1. Finally, post an announcement in #announcements on Grommet Slack, while thanking the contributors of the release in the announcement.
+1. Go to grommet and update the theme dependency. Make sure the theme displays well on storybook "All" story.
+1. Finally, post an announcement in #hpe-design-system on Slack.
