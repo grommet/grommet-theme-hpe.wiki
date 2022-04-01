@@ -31,7 +31,7 @@ If your application is not using ResponsiveContext, the new breakpoints will **N
 
 These changes can be achieved with a "Find all and replace" approach, but it is recommended that individual instances are visually verified to ensure no regressions are introduced.
 
-If using ResponsiveContext, continue on. If not, upgrade away and start thinking about how responsive behaviors will improve your customers’ experiences.
+If using ResponsiveContext, continue reading. If not, upgrade away and start thinking about how responsive behaviors will improve your customers’ experiences.
 
 ### Check for consumption of responsive context === ‘small’
 The new `xsmall` breakpoint will affect areas of your application that rely on ResponsiveContext’s small (note: this is a change from size --> small) as a way to conditionally render component and layout behaviors.
