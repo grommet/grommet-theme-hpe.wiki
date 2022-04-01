@@ -1,5 +1,3 @@
-# Migrating from HPE Theme 2.x to 3.x
-
 This migration guide is intended to create a smoother migration from HPE theme ^2.0.0 to HPE theme ^3.0.0. Thank you for using the HPE Design System.
 
 ## Breaking Changes
