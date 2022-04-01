@@ -1,5 +1,5 @@
 ## Enhanced control over responsive layouts
-`grommet-theme-hpe` ships with additional responsive breakpoints, allowing applications to easily execute content layouts which look great on device and across any window size. The new breakpoints help deliver the optimal user experience for HPE customers.
+`grommet-theme-hpe` 3.x ships with additional responsive breakpoints, allowing applications to easily execute content layouts which look great on device and across any window size. The new breakpoints help deliver the optimal user experience for HPE customers.
 
 * Gain precise control over how page layouts respond and adapt.
 * Ensure your content hierarchy is optimally presented across screen sizes.
