@@ -9,7 +9,7 @@ This migration guide is intended to create a smoother migration from HPE theme ^
 
 See the table below for breakpoints defined by the HPE Design System.
 
-| T-shirt Size   | NEW Range (px)         |  OLD (deprecated) Range |
+| Breakpoint   | NEW Range (px)         |  OLD (deprecated) Range |
 | -------------- | ----------    | -----------------:
 | **xsmall**    | 576 and below |      N/A
 | **small**     | 577 - 768     |      768 and below
