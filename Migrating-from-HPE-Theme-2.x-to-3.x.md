@@ -43,7 +43,7 @@ Many times we use `size !== 'small'` in order to show a Header with Navigation B
 The new `xsmall` breakpoint will affect areas of your application that rely on ResponsiveContext's `size` as a way to conditionally render component and layout behaviors. By convention Grommet uses `size` to consume ResponsiveContext, substitute your variable names as appropriate.
 
 1. Any uses of `(size or variable name) !== 'small'` should be replaced with `!['xsmall', 'small'].includes(size)`.
-1. Any uses of `(size or variable name) === 'small'` should be replaced with `!['xsmall', 'small'].includes(size)`.
+1. Any uses of `(size or variable name) === 'small'` should be replaced with `['xsmall', 'small'].includes(size)`.
 
 ### Example of Required Code Changes
 
