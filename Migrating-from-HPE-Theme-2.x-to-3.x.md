@@ -36,7 +36,7 @@ If using ResponsiveContext, continue reading. If not, upgrade away and start thi
 ### Check for consumption of responsive context === ‘small’
 The new `xsmall` breakpoint will affect areas of your application that rely on ResponsiveContext’s small (note: this is a change from size --> small) as a way to conditionally render component and layout behaviors.
 
-Many times we use `size !== 'small'` in order to show a Header with Navigation Buttons when we are on larger screens else we show Navigaaation Buttons would be collapsed into a Menu on smaller screens.
+One example of this is in a Header. On larger screens, we show navigation buttons in a row, but on a smaller screen we collapse the buttons into a Menu. In these instances, we often use `size !== 'small'` in order to determine if the buttons should render in a row or as a Menu.
 
 ### Ensure Backwards Compatibility
 
