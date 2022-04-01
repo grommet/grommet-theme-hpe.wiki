@@ -27,9 +27,7 @@ The change in range definitions for HPE Theme’s responsive breakpoints may imp
 * Provide recommended mitigations.
 
 ### Check for use of ResponsiveContext
-If your application is not using ResponsiveContext, the new breakpoints will not impact your implementation.
-
-If your team is using VS code you can easily use the Search to type in ResponsiveContext to get all of the results in which you are using ResponsiveContext.
+If your application is not using ResponsiveContext, the new breakpoints will **NOT** impact your implementation.
 
 These changes can be achieved with a "Find all and replace" approach, but it is recommended that individual instances are visually verified to ensure no regressions are introduced.
 
