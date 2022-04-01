@@ -1,8 +1,8 @@
 Welcome to the Design-System theme Migration guide!
 
-Thank you for choosing HPE design-system theme, the theme includes the latest and greatest from HPE Brand and the Experience Design Studio.
+This migration guide is intended to create a smoother migration from HPE theme ^1.0.0 to HPE theme (^2.0.0). 
 
-In case you are planning an upgrade from an existing HPE theme (^1.0.0) to the design-system theme (^2.0.0 or stable), the following should help achieve a smoother migration.
+Thank you for choosing HPE Design System theme.
 
 # Components & Utils with Breaking Changes
 
