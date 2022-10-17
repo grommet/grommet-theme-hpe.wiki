@@ -83,7 +83,9 @@ FormFields and inputs will also receive the `6px` rounding to align with button 
 
 ### NEW Dark mode palette
 
-To better mirror the light mode experience, the dark mode colors have shifted to a more neutral palette.  All Grommet applications automatically support both light and dark modes. 
+To better mirror the light mode experience, the dark mode colors have shifted to a more neutral palette.  All Grommet applications automatically support both light and dark modes.
+
+Dark theme mode can be used in the product space for accessibility and low light situations. The v3 deep grey/blue color aligned with Brand's previous standards, but over the years we've found that it didn’t blend with operating system settings for dark modes, there were a lot of color conflicts with the cooler hue of the blueish text being blended with artwork or other interface components, and the text was quite muddy if you compare old to new. The change now aligns our light and dark themes to be more complimentary and increases accessibility. This also brings more seamless alignment with events, [hpe.com](http://hpe.com/), and other HPE experiences. The change allows us to more holistically blend our various elements with our palette of colors and content going forward.
 
 NOTE: It will be quite apparent if your implementation has instances where HEX or custom color values were used instead of HPE theme color names. Clean those instances up so that you get the full advantage of the theme and your users get a clean, seamless experience.
 
