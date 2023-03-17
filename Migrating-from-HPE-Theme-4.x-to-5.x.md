@@ -1,6 +1,6 @@
 The HPE brand is being refreshed. From updated buttons to refined typography, `grommet-theme-hpe` v5 supports HPE’s brand strategy by delivering the latest brand expression for HPE products.
 
-The following guide summarizes [notable enhancements](#notable-enhancements), [steps to upgrade](#upgrading-to-v5.x), and comprehensive [release notes]().
+The following guide summarizes [notable enhancements](#notable-enhancements), [steps to upgrade](#upgrading-to-v5x), and comprehensive [release notes]().
 
 Because the HPE brand is living and evolving, its expression changes over time. Consuming behaviors and styles directly from Grommet and the HPE theme allow for products to stay current, consistent, and accessible in a timely, pain-free manner. Thank you for using `grommet-theme-hpe` and accelerating HPE’s journey to one.
 
@@ -14,7 +14,7 @@ Reduced font-weights and modified grayscale colors deliver a more modern and app
 
 Headings, data table header cells, name value pairs and other components that previously used “bold” now use font-weight 500 with color=”text-strong”.
 
-Note: See [Upgrading to v5.x](#upgrading-to-v5.x) for details on potential manual changes needed to align typographic instances with the latest brand direction.
+Note: See [Upgrading to v5.x](#upgrading-to-v5x) for details on potential manual changes needed to align typographic instances with the latest brand direction.
 
 ### Modified grayscale
 
@@ -26,7 +26,7 @@ To support more efficient use of screen real-estate for information dense tasks,
 
 Lastly, heading sizing has also been reduced so use of `size=”small”` on headings is no longer necessary. Best practice recommendation is to avoid use of the `size` property; instead inherit sizing directly from the theme.
 
-Note: See [Upgrading to v5.x](#upgrading-to-v5.x) for details on potential manual changes needed to align typographic instances with the latest brand direction.
+Note: See [Upgrading to v5x](#upgrading-to-v5.x) for details on potential manual changes needed to align typographic instances with the latest brand direction.
 
 <img width="300" alt="Screen Shot 2023-02-15 at 3 26 34 PM" src="https://user-images.githubusercontent.com/12522275/226053417-5c2312ac-3c3c-4813-8b1a-c7d8acb6fc13.png">
 
