@@ -26,7 +26,7 @@ To support more efficient use of screen real-estate for information dense tasks,
 
 Lastly, heading sizing has also been reduced so use of `size=”small”` on headings is no longer necessary. Best practice recommendation is to avoid use of the `size` property; instead inherit sizing directly from the theme.
 
-Note: See [Upgrading to v5x](#upgrading-to-v5.x) for details on potential manual changes needed to align typographic instances with the latest brand direction.
+Note: See [Upgrading to v5.x](#upgrading-to-v5x) for details on potential manual changes needed to align typographic instances with the latest brand direction.
 
 <img width="300" alt="Screen Shot 2023-02-15 at 3 26 34 PM" src="https://user-images.githubusercontent.com/12522275/226053417-5c2312ac-3c3c-4813-8b1a-c7d8acb6fc13.png">
 
