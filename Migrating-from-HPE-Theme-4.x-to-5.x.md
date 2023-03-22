@@ -1,6 +1,6 @@
 The HPE brand is being refreshed. From updated buttons to refined typography, `grommet-theme-hpe` v5 supports HPE’s brand strategy by delivering the latest brand expression for HPE products.
 
-The following guide summarizes [notable enhancements](#notable-enhancements), [steps to upgrade](#upgrading-to-v5x), and comprehensive [release notes]().
+The following guide summarizes [notable enhancements](#notable-enhancements), [steps to upgrade](#upgrading-to-v5x), and comprehensive [release notes](https://github.com/grommet/grommet-theme-hpe/releases/tag/v5.0.0).
 
 Because the HPE brand is living and evolving, its expression changes over time. Consuming behaviors and styles directly from Grommet and the HPE theme allow for products to stay current, consistent, and accessible in a timely, pain-free manner. Thank you for using `grommet-theme-hpe` and accelerating HPE’s journey to one.
 
@@ -112,4 +112,4 @@ For icons rendered in Buttons, Anchors, Notifications with no size overrides, th
 
 ### Snapshot changes
 
-If you’re using snapshot tests, there will be changes to those snapshots due to the styling changes in the mentioned components. For details on the specific value changes, see the [Release Notes]().
+If you’re using snapshot tests, there will be changes to those snapshots due to the styling changes in the mentioned components. For details on the specific value changes, see the [Release Notes](https://github.com/grommet/grommet-theme-hpe/releases/tag/v5.0.0).
