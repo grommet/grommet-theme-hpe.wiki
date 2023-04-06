@@ -49,6 +49,16 @@ Primary buttons now receive a subtle gradient on hover.
 
 <img width="150" alt="Screen Shot 2023-02-15 at 3 39 56 PM" src="https://user-images.githubusercontent.com/12522275/226054949-3cc600d3-451d-4d82-92c1-87806adf6938.png">
 
+### Updated badge placement
+
+In order to ensure a badge does not obscure identifying aspects of an icon, the placement of button badges has been updated to always align to the top-right corner of the button as opposed to overlapping with the icon itself. Certain icons have identifying information at the top-right corner of the icon, so this adjustment provides a better across-the-board experience for badging.
+
+Some common use cases where you might notice changes to badge placement is in filtering and notification buttons. See screenshots below of how badges will now render.
+
+  
+<img width="453" alt="Screen Shot 2023-04-06 at 11 21 25 AM" src="https://user-images.githubusercontent.com/12522275/230462996-ac249e6f-8c86-4e78-95e2-7d1640c94214.png">
+
+
 
 ## Updated Anchor treatment
 
