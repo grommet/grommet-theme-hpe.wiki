@@ -97,7 +97,11 @@ Previously, many designs called for “small” heading sizes to tighten up scre
 To quickly identify `size` property overrides that should be removed, use the following RegEx to search your code base.
 
 ```
-<Heading.*size
+// find
+<Heading([^>]*?|\n)( )?size="([^"]+)"([^>]*?|\n)>
+
+// replace
+<Heading$1$4>
 ``` 
 
 This will flag instances where a size property is overriding the theme values.
@@ -107,7 +111,21 @@ This will flag instances where a size property is overriding the theme values.
 In order to align with the latest direction to limit use of “bold” font-weight, it’s necessary to update use of `weight=”bold”` on Text instances to `weight={500}`. To quickly identify `weight` property overrides that should be updated, use the following RegEx to search your code base. 
 
 ```
-<Text.*weight=”bold”
+// Step 1
+
+// find
+<Text([^>]*?|\n)weight="bold"([^>]*?|\n)>
+
+// replace
+<Text$1weight={500}$2>
+
+// Step 2
+
+// find
+<Text(?!([^>]*?|\n)color="text-strong"([^>]*?|\n))([^>]*?|\n)weight=\{500\}(?!([^>]*?|\n)color="text-strong"([^>]*?|\n))([^>]*?|\n)>
+
+// replace
+<Text$3weight={500} color="text-strong"$6>
 ```
 
 This will flag instances where a weight of bold is applied.
