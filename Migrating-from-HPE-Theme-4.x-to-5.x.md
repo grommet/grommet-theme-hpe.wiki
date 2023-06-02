@@ -86,9 +86,15 @@ As an example, the [HPE Design System site](https://design-system.hpe.design/) u
 
 ## Upgrading to v5.x
 
-To upgrade to grommet-theme-hpe v5, simply update your package.json to the latest version. There are no breaking changes in terms of functionality with this release.
+To upgrade to grommet-theme-hpe v5, simply update your package.json to the latest version. There are no breaking changes in terms of functionality with this release. However, updates to your Content security policy may be needed to render the font files. See details related to [font files CDN changes](#font-files-cdn-changes).
 
-However, your code may require some manual removal or adjustments to property overrides on typographic components to align with the latest from HPE Brand Central. See details below.
+In addition, your code may require some manual removal or adjustments to property overrides on typographic components to align with the latest from HPE Brand Central. See details below.
+
+### Font files CDN changes
+
+The CDN hosting the font files has been changed from that of previous versions. The motivation for this change was to use the font files distributed by brand and hosted on an HPE domain. This change ensures that there are no business unit specific font files.
+
+Because the url of the CDN has changed, this may require updates to your Content-Security policy. Previously, the fonts were hosted under `https://d3hq6blov2iije.cloudfront.net/fonts/HPEXS-Metric-Fonts`. In v5, the fonts are hosted under `https://www.hpe.com/h41225/hfws-static/fonts/metric-hpe-web`.
 
 ### Headings
 
