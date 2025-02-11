@@ -125,13 +125,88 @@ The following colors are now considered deprecated and will be removed in a futu
 | selected-background | background-selected-primary-strong or background-selected-primary |
 | selected-text | text-onSelectedPrimaryStrong or text-onSelectedPrimary |
 | blue | decorative-blue |
-| blue | decorative-blue |
-| blue | decorative-blue |
-| blue | decorative-blue |
+| green | decorative-green |
+| teal | decorative-teal |
+| purple | decorative-purple |
+| red | decorative-red |
+| orange | decorative-orange |
+| yellow | decorative-yellow |
+| blue! | decorative-blue |
+| green! | decorative-green |
+| teal! | decorative-teal |
+| purple! | decorative-purple |
+| red! | decorative-red |
+| orange! | decorative-orange |
+| yellow! | decorative-yellow |
+| placeholder | text-placeholder |
+| text-primary-button | text-onPrimaryStrong |
 
-The following is a list of new colors:
+The following is a list of new colors. For full details on color usage, see [design tokens documentation](https://design-system.hpe.design/design-tokens/all-design-tokens).
 
-INSERT TABLE
+| New colors |
+| ---- |
+| background-contrast-hover |
+| background-critical |
+| background-warning |
+| background-ok |
+| background-info |
+| background-unknown |
+| background-primary-strong |
+| background-primary-strong-hover |
+| background-primary-xstrong |
+| background-selected-primary-strong |
+| background-selected-primary-strong-hover |
+| background-selected-primary |
+| background-selected-primary-hover |
+| background-neutral-xstrong |
+| border-disabled |
+| border-selected |
+| border-critical |
+| border-info |
+| border-ok |
+| border-warning |
+| border-unknown |
+| text-onPrimaryStrong |
+| text-primary |
+| text-primary-hover |
+| text-critical |
+| text-warning |
+| text-ok |
+| text-info |
+| text-unknown |
+| text-heading |
+| text-onSelectedPrimaryStrong |
+| text-onSelectedPrimary |
+| text-onStrong |
+| text-onCritical |
+| text-onCritical-strong |
+| text-onWarning |
+| text-onWarning-strong |
+| text-onOk |
+| text-onOk-strong |
+| text-onInfo |
+| text-onInfo-strong |
+| text-onUnknown |
+| text-onUnknown-strong |
+| icon-default |
+| icon-strong |
+| icon-weak |
+| icon-disabled |
+| icon-critical |
+| icon-warning |
+| icon-ok |
+| icon-info |
+| icon-unknown |
+| icon-primary |
+| icon-onPrimaryStrong |
+| icon-onSelectedPrimaryStrong |
+| icon-onSelectedPrimary |
+| decorative-brand |
+| decorative-brand |
+| decorative-brand |
+
+
+
 
 ## Future major changes for v7.0.0
 
