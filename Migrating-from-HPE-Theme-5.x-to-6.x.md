@@ -202,11 +202,27 @@ The following is a list of new colors. For full details on color usage, see [des
 | icon-onSelectedPrimaryStrong |
 | icon-onSelectedPrimary |
 | decorative-brand |
-| decorative-brand |
-| decorative-brand |
-
-
-
+| decorative-green |
+| decorative-purple |
+| decorative-teal |
+| decorative-blue |
+| decorative-red |
+| decorative-orange |
+| decorative-yellow |
+| decorative-neutral |
+| decorative-neutral-hover |
+| dataVis-categorical-10 |
+| dataVis-categorical-20 |
+| dataVis-categorical-30 |
+| dataVis-categorical-40 |
+| dataVis-categorical-50 |
+| dataVis-categorical-60 |
+| dataVis-categorical-70 |
+| dataVis-categorical-80 |
+| foreground-primary |
+| foreground-critical |
+| foreground-warning |
+| foreground-unknown |
 
 ## Future major changes for v7.0.0
 
