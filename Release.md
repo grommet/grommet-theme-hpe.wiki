@@ -15,8 +15,7 @@ This wiki page is documenting the Grommet release process:
 1. Have the PR reviewed by another dev and merged - to play it safe, continue to the next step after circleci finishes without any errors/warnings.
 1. `git checkout master && git pull`
 1. Create github tag `git tag vX.Y.Z` - One has to include the “v” on the tag, so cicrcleci/github will register it properly.
-1. After it passes, push tag using `git push origin vX.Y.Z`.
-1. Run locally `yarn build` to create the production files.
+1. Push tag using `git push origin vX.Y.Z`.
 
 ## On Github
 1. Create the release https://github.com/grommet/grommet-theme-hpe/releases) from the draft that should have been created automatically on the github releases page.
