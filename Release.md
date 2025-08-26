@@ -10,9 +10,9 @@ This wiki page is documenting the Grommet release process:
 ## Let's Get Started
 1. Open your local clone of grommet-theme-hpe - make sure it is all cleaned up without any local changes on your master branch.
 1. `git pull` - make sure you are up to date with the master branch.
-1. In `package.json` update the version following the [Semantic Versioning](https://semver.org/) conventions.
-1. Add and commit directly to master with message Updated vX.Y.Z (i.e., Updated v2.17.0) - This is the only time we directly commit to the master branch (EVER 😉).
-1. `git push` the commit of package.json - to play it safe, continue to the next step after circleci finishes without any errors/warnings.
+1. `yarn changeset version`
+1. Checkout a branch and commit with message Updated vX.Y.Z (i.e., Updated v2.17.0).
+1. Have the PR reviewed by another dev and merged - to play it safe, continue to the next step after circleci finishes without any errors/warnings.
 1. Create github tag `git tag vX.Y.Z` - One has to include the “v” on the tag, so cicrcleci/github will register it properly.
 1. Check that the push to master has passed in [CircleCI](https://app.circleci.com/pipelines/github/grommet/grommet). 
 1. After it passes, push tag using `git push origin vX.Y.Z`.
