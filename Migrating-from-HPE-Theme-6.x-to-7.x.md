@@ -22,13 +22,13 @@ An expanded range of t-shirt sizes for spacing, height, and widths addresses lay
 
   * Has parity with existing scale which means that all designs may be recreated with the new scale without any layout shifts.
 
-  * New medium = current medium; however, rest of t-shirt sizes will need to be mapped to achieve design parity.
+  * New `medium` = current `medium`; however, rest of t-shirt sizes will need to be mapped to achieve design parity.
 
-  * Every t-shirt size may be composed by smaller t-shirt sizes and/or divided into halves, thirds, quarters, ... 12ths, etc. (e.g. small + small= large, or xsmall + xsmall + xsmall = large, or even medium + xsmall = large)
+  * Every t-shirt size may be composed by smaller t-shirt sizes and/or divided into halves, thirds, quarters, ... 12ths, etc. (e.g. `small` + `small` = `large`, or `xsmall` + `xsmall` + `xsmall` = `large`, or even `medium` + `xsmall` = `large`)
 
 * Design-to-code parity: Completes alignment for t-shirt size values in grommet-theme-hpe with those defined in Figma and hpe-design-tokens v1, ensuring consistency across design and development.
 
-* Resolves temporary design-code discrepancy: To ease adoption for existing applications, v6 focused solely on visual style updates. Expanded t-shirt sizes [were omitted](https://github.com/grommet/grommet-theme-hpe/wiki/Migrating-from-HPE-Theme-5.x-to-6.x#future-major-changes-for-v700), as they introduce breaking changes in the form of layout shifts. This created a temporary misalignment between Figma and grommet-theme-hpe. With broad adoption of the latest Figma components, v7 addresses this misalignment debt.
+* Resolves temporary design-code discrepancy: To ease adoption for existing applications, v6 focused solely on visual style updates. Expanded t-shirt sizes [were omitted](https://github.com/grommet/grommet-theme-hpe/wiki/Migrating-from-HPE-Theme-5.x-to-6.x#future-major-changes-for-v700), as they introduce breaking changes in the form of layout shifts. This created a temporary misalignment between Figma and `grommet-theme-hpe`. With broad adoption of the latest Figma components, v7 addresses this misalignment debt.
 
 * Focused migration scope: The scope of changes in v7 is limited to t-shirt sizing and some accessibility improvements. The limited scope is intended to help teams assess any layout regressions and review pull requests with greater confidence. To achieve layout parity, [t-shirt sizes need to be re-mapped](https://github.com/grommet/grommet-theme-hpe/wiki/Migrating-from-HPE-Theme-6.x-to-7.x#New-t-shirt-sizes) (e.g. replace existing "small" with new "xsmall").
 
