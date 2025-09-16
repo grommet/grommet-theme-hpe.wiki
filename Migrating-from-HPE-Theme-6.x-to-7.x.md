@@ -6,7 +6,7 @@ An expanded range of t-shirt sizes for spacing, height, and widths addresses lay
 
 * [Key benefits](https://github.com/grommet/grommet-theme-hpe/wiki/Migrating-from-HPE-Theme-6.x-to-7.x#Key-benefits)
 
-* [Upgrading to v7.x](https://github.com/grommet/grommet-theme-hpe/wiki/Migrating-from-HPE-Theme-6.x-to-7.x#Upgrading-to-v7.x)
+* [Upgrading to v7.x](https://github.com/grommet/grommet-theme-hpe/wiki/Migrating-from-HPE-Theme-6.x-to-7.x#upgrading-to-v7x)
 
 * [New t-shirt sizes](https://github.com/grommet/grommet-theme-hpe/wiki/Migrating-from-HPE-Theme-6.x-to-7.x#New-t-shirt-sizes)
 
