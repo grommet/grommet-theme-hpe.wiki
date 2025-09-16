@@ -30,3 +30,4 @@ Confirm the release was successful by the following:
 ## Last Steps
 1. Go to grommet and update the theme dependency. Make sure the theme displays well on storybook "All" story.
 1. Finally, post an announcement in #hpe-design-system on Slack.
+1. Upload scan to VTN
