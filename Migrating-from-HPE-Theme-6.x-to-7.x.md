@@ -1,4 +1,4 @@
-grommet-theme-hpe v7.0.0 provides designers and developers greater flexibility for their layouts by introducing an expanded sizing options.
+grommet-theme-hpe v7.0.0 provides designers and developers greater flexibility for layouts by introducing expanded sizing options.
 
 An expanded range of t-shirt sizes for spacing, height, and widths addresses layout situations where "medium" might have been too narrow and "large" too wide. With v7's greater selection of sizes, you can find a t-shirt size that fits "just right."
 
