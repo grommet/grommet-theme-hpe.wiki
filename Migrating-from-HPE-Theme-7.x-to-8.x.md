@@ -1,4 +1,4 @@
-`grommet-theme-hpe` v8.0.0-Landmark provides designers and developers greater alignment with HPE’s refreshed visual identity by introducing an updated set of design tokens that reflect the new base color palette and design language.
+`grommet-theme-hpe v8` provides designers and developers greater alignment with HPE’s refreshed visual identity by introducing an updated set of design tokens that reflect the new base color palette and design language.
 
 ## Contents
 
