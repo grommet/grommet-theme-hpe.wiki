@@ -50,6 +50,16 @@ This theme introduces an improved data visualization palette, developed in colla
 
 The new palette is designed to reduce visual conflict with status colors, making it easier to distinguish between data and system feedback. Overall, it brings a more cohesive and accessible visual experience to our products.
 
+Data visualization colors include and should be applied in order from 0 to 7 to ensure adequate contrast ratios between adjacent data series:
+- `graph-0`
+- `graph-1`
+- `graph-2`
+- `graph-3`
+- `graph-4`
+- `graph-5`
+- `graph-6`
+- `graph-7`
+
 <img width="404" height="40" alt="Data visualization colors" src="https://github.com/user-attachments/assets/b6d02d09-4334-417d-94cb-fe317f062293" />
 
 &nbsp;
