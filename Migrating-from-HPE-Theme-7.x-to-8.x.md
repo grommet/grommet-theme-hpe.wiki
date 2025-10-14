@@ -19,7 +19,7 @@
 
 Complimenting HPE’s updated brand expression, **HPE Designs Tokens v2-Landmark** delivers a refined set of design tokens aligned with the new base color palette, typography, and updated design language.
 
-This release ensures foundational styles - such as color, spacing, typography, and elevation - are consistent across all digital products and experiences. `hpe-design-tokens` v2-Landmark updates the previous set of primitives and semantic values to align with HPE brand.
+This release ensures foundational styles - such as color, spacing, typography, and elevation - are consistent across all digital products and experiences. `hpe-design-tokens` v2-Landmark updates all component style and semantic values to align with HPE brand.
 
 ### Brand-aligned color strategy
 
