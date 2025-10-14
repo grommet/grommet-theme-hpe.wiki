@@ -82,6 +82,7 @@ Status colors, used to communicate key states such as success, warning, error, a
 #### New decorative color
 
 - `decorative-cyan`
+<img width="158" height="44" alt="image" src="https://github.com/user-attachments/assets/b1265092-a856-49de-a947-932bd1cd5af2" />
 
 #### New primary button treatment
 The primary button now features dark tones from the updated neutral palette.
