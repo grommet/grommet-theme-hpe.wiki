@@ -12,7 +12,7 @@
   * [New font face: Introducing Graphik](#new-font-face-introducing-graphik)
   * [New HPE icons](#hpe-icons)
   * [Removed colors](#removed-colors)
-* [Upgrading to v8.x](#upgrading-to-v8.x)
+* [Upgrading to v8.x](#upgrading-to-v8x)
 
 
 ## Key benefits 
