@@ -63,6 +63,7 @@ Data visualization colors include and should be applied in order from 0 to 7 to 
 <img width="404" height="40" alt="Data visualization colors" src="https://github.com/user-attachments/assets/b6d02d09-4334-417d-94cb-fe317f062293" />
 
 &nbsp;
+Additionally, meters and charts include accessibility enhancements through built-in "dividers" providing clear delineation between data series.
 
 <img width="387" height="172" alt="Example meter chart with data visualization colors applied" src="https://github.com/user-attachments/assets/d1c14deb-5a06-4d49-a8b4-468429181ea6" />
 
