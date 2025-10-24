@@ -39,7 +39,7 @@ Text, icons and borders are use new cooler greys from the primary palette.
 
 | Light mode | Dark mode |
 | -- | -- |
-|<img width="461" height="473" alt="Example assets rendered with cool greys on light background" src="https://github.com/user-attachments/assets/bb7e66d8-364a-410c-8852-0554fcc9168c" />|<img width="461" height="473" alt="Example assets rendered with cool greys on dark background" src="https://github.com/user-attachments/assets/8bab4467-e278-4334-a908-467697d7ac75" />|
+|<img width="461" height="473" alt="Neutral - Light mode" src="https://github.com/user-attachments/assets/2a8df5d7-b19e-4c0d-beb5-16c5eaa1403a" />|<img width="461" height="473" alt="Example assets rendered with cool greys on dark background" src="https://github.com/user-attachments/assets/8bab4467-e278-4334-a908-467697d7ac75" />|
 
 ## Notable changes
 
@@ -73,16 +73,17 @@ Status colors, used to communicate key states such as success, warning, error, a
 
 ##### Status backgrounds
 
-<img width="300" height="60" alt="Critical, warning, okay, and okay status color backgrounds" src="https://github.com/user-attachments/assets/25db24da-f137-4a60-969e-eda6e028592e" />
+<img width="502" height="101" alt="Status row" src="https://github.com/user-attachments/assets/aa779812-24ed-4e27-82be-85366de91941" />
 
 &nbsp;
 
-<img width="400" height="209" alt="notification messages with status colors applied" src="https://github.com/user-attachments/assets/ff51ea95-fbf8-4e1f-835e-6387152e4a94" />
+<img width="502" height="293" alt="Notifications" src="https://github.com/user-attachments/assets/1f433172-4a6d-404d-9971-ce373c6ce523" />
 
 #### New decorative color
 
 - `decorative-cyan`
-<img width="158" height="44" alt="image" src="https://github.com/user-attachments/assets/b1265092-a856-49de-a947-932bd1cd5af2" />
+<img width="80" height="80" alt="New color Cyan" src="https://github.com/user-attachments/assets/4e9eec57-bed7-4347-a901-ae446319c6e7" />
+
 
 #### New primary button treatment
 The primary button now features dark tones from the updated neutral palette.
@@ -97,7 +98,8 @@ One of the most significant changes in the Landmark update is the introduction o
 
 All design tokens and styles, headings and paragraph text, have been updated to include the new font, and are immediately available for use. The component library is also using these styles. This change ensures visual consistency and alignment with the refreshed brand identity.
 
-<img width="316" height="239" alt="Headings using HPE Graphik font face at various sizings" src="https://github.com/user-attachments/assets/38adb5ea-e433-42bd-82de-138e0849fc64" />
+<img width="316" height="286" alt="Headings" src="https://github.com/user-attachments/assets/5d88e081-2131-485c-aace-d58de25419fe" />
+
 
 &nbsp;
 
@@ -108,7 +110,7 @@ All design tokens and styles, headings and paragraph text, have been updated to 
 ### HPE icons
 `grommet-theme-hpe v8` (v2-Landmark) theme now features the newly introduced set of rounded HPE icons, enhancing visual consistency and modern appeal. To achieve v2-Landmark styling, users of `grommet-icons` should migrate to `@hpe-design/icons-grommet`. [Icon migration guide](https://github.com/grommet/hpe-design-system/wiki/Migrating-from-grommet%E2%80%90icons-to-@hpe%E2%80%90design%5Cicons%E2%80%90grommet)
 
-<img width="224" height="33" alt="HPE Icons" src="https://github.com/user-attachments/assets/28da983b-e2be-454e-9dc9-b93ede87fff3" />
+<img width="256" height="64" alt="HPE Icons" src="https://github.com/user-attachments/assets/6a08daf8-5b2f-4298-82b4-b2b20668af83" />
 
 ## Removed colors
 The following colors have been removed:
@@ -133,7 +135,8 @@ Use `decorative-cyan` in place of `decorative-teal`.
 `background-critical`
 `foreground-critical`
 
-<img width="215" height="332" alt="Colors" src="https://github.com/user-attachments/assets/27e9ef9e-272d-4692-93eb-7199e148e007" />
+<img width="353" height="528" alt="Critical" src="https://github.com/user-attachments/assets/05b63db3-dd0a-49d6-b8fc-c81feef41b82" />
+
 
 
 ### Substituting yellow & orange
@@ -144,13 +147,13 @@ If you used decorative yellow or orange as a warning color you can use these col
 `background-warning`
 `foreground-warning`
 
-<img width="221" height="194" alt="Colors2" src="https://github.com/user-attachments/assets/939e4c3d-ba52-4fd6-a72a-4da04a8bb1b7" />
+<img width="363" height="320" alt="Warning" src="https://github.com/user-attachments/assets/d4c247a9-fcb5-433e-997f-6f76c30b6d87" />
 
 
 ### All other colors
 For all other colors, please make sure to substitute the removed colors with another appropriate color from the decorative set that suits the use case.
 
-<img width="205" height="333" alt="Frame 2131328794" src="https://github.com/user-attachments/assets/09849541-64a4-4985-9c03-eab7b2093623" />
+<img width="338" height="528" alt="Decorative" src="https://github.com/user-attachments/assets/80580d1a-88e6-417c-9b98-c60028339afc" />
 
 ## Upgrading to v8.x
 
