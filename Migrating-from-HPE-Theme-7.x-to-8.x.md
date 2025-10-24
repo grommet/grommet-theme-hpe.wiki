@@ -103,7 +103,8 @@ All design tokens and styles, headings and paragraph text, have been updated to 
 
 &nbsp;
 
-<img width="880" height="130" alt="Paragraph using Graphik font face" src="https://github.com/user-attachments/assets/524d7821-93f0-48de-93b0-0e6a2b447a4f" />
+<img width="434" height="162" alt="Paragraph" src="https://github.com/user-attachments/assets/666fe22a-9806-473f-afd0-5e845561733c" />
+
 
 ------------------------------------------
 
