@@ -170,6 +170,12 @@ yarn upgrade grommet-theme-hpe@8
 pnpm update grommet-theme-hpe@8
 ```
 
+**Upgrade to styled-components v6**
+
+Ensure you are on v6 of styled-components. Support for v5 has been dropped in this version of the theme.
+
+https://styled-components.com/docs/faqs#what-do-i-need-to-do-to-migrate-to-v6
+
 **Update font face**
 `grommet-theme-hpe` provide `font-face` declarations within the theme. If you use fonts supplied by the theme, no changes are required. All UI components will automatically consume the new HPE Graphik fonts. 
 
