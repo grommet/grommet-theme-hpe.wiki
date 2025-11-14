@@ -114,10 +114,10 @@ The following colors are now considered deprecated and will be removed in a futu
 | validation-critical | background-critical |
 | validation-warning | background-warning |
 | validation-ok | background-ok |
-| status-critical | icon-critical or text-critical |
-| status-warning | icon-warning or text-warning |
-| status-ok | icon-ok or text-ok |
-| status-unknown | icon-unknown or text-unknown |
+| status-critical | icon-critical or text-critical or foreground-critical |
+| status-warning | icon-warning or text-warning or foreground-warning |
+| status-ok | icon-ok or text-ok or foreground-primary |
+| status-unknown | icon-unknown or text-unknown or foreground-unknown |
 | background-layer-overlay | background-screenOverlay |
 | active-background | background-active |
 | disabled-text | text-disabled |
