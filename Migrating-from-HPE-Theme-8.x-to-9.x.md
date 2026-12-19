@@ -1,18 +1,12 @@
-
-
-> **Draft for review. Not published.** Updated on 17 December 2026 against `grommet-theme-hpe@9.0.0-alpha.6`, which uses `hpe-design-tokens@3.0.0-alpha.13`. v9 is still in alpha, so details can change. Passages marked **Not settled yet** are waiting on a decision, and they are collected under Still to be decided. Remove this note, those passages and that section before publishing.
-
-`grommet-theme-hpe` v9 brings surfaces to Grommet applications. Surfaces are the backgrounds a page is built from: the page itself, the containers on it, and anything that opens over it, such as a menu or a modal. v9 adds a color for each of those roles and uses them in its components. In light mode, this moves the look from a grey page with white containers to a white page with lightly toned containers.
+`grommet-theme-hpe` v9 delivers the "Landmark surface aesthetic, by bringing surfaces to Grommet applications. Surfaces are the backgrounds a page is built from: the page itself, the containers on it, and anything that opens over it, such as a menu or a modal. v9 adds a color for each of those roles and uses them in its components. In light mode, this moves the look from a grey page with white containers to a white page with lightly toned containers.
 
 v9 also changes how a page is spaced. The space above and below a page now comes from `Page`, where it used to come from `PageHeader`.
 
 No color has been removed or renamed, the colors you use today keep their values, and no component props have changed. Three things need your attention:
 
 - **A few components look different as soon as you upgrade**, because the theme now gives them a surface color. See What changes when you upgrade.
-- **Pages are spaced differently as soon as you upgrade**, and the new spacing needs a newer Grommet. See Page spacing.
+- **Pages are spaced differently as soon as you upgrade**, and the new spacing needs Grommet v2.60.x. See Page spacing.
 - **The page and container backgrounds in your own code should move to the surface colors.** You choose when. This is the part that changes how your application looks in light mode, and that change is intended. See Upgrading to v9.x.
-
-There is also one detail for code that reads the theme object directly. See If you read the theme object directly.
 
 For the complete list of changes, see the [release notes](https://github.com/grommet/grommet-theme-hpe/releases).
 
@@ -45,8 +39,6 @@ The two tones take turns. A container uses the tone that the container behind it
 A floating layer starts the sequence again, so a card inside a modal uses tone 1, the same as a card on a page.
 
 Some backgrounds are not surfaces and stay as they are: status backgrounds such as `background-critical`, accent backgrounds, and `background-contrast` for a small fill inside a component, such as a card footer or a table header band.
-
-You may also notice `surface-10`, `surface-20` and `surface-30` among the theme's colors, and `--hpe-color-surface-10` and its neighbors in the CSS. They are internal values aliased by the four surface colors. Don't use them directly.
 
 [Understanding surfaces](https://design-system.hpe.design/foundation/surfaces) explains the model. [Designing with surfaces](https://design-system.hpe.design/foundation/designing-with-surfaces) helps you decide whether content needs a container at all. For the value of each color in light and dark mode, see the [release notes](https://github.com/grommet/grommet-theme-hpe/releases).
 
@@ -85,7 +77,7 @@ In v8, the space at the top of a page came from `PageHeader`, and nothing added 
 
 These are the sizes on screens wider than 768px. On narrower screens each one is half as big. The space at the sides of a page has not changed.
 
-The new spacing needs Grommet 2.60.0 or later. See Step 1.
+The new spacing needs Grommet v2.60.0 or later. See Step 1.
 
 Check the places where you set this spacing yourself:
 
@@ -95,21 +87,6 @@ Check the places where you set this spacing yourself:
 - **Space you added at the bottom another way**, such as padding on the last `Box`. It now comes on top of the 96px from `Page`.
 - **A **`PageHeader`** outside a **`Page`, in a `Layer` for example. It no longer brings its own space, so add padding to whatever contains it.
 
-### If you read the theme object directly
-
-Most applications pass color names to components and never need this. It matters only if your code looks inside the theme.
-
-In v8, `theme.global.colors.background` was an object with `light` and `dark` values. In v9 it is the name `'background-surface-base'`, so `theme.global.colors.background.light` is `undefined`.
-
-```jsx
-// Before
-const pageColor = theme.global.colors.background.light;
-
-// After
-const pageColor = theme.global.colors['background-surface-base'].light;
-```
-
-To get the color for the current mode, `normalizeColor('background', theme)` from `grommet/utils` works in both versions.
 
 ## Upgrading to v9.x
 
@@ -123,11 +100,6 @@ If you are not on the latest 8.x yet, move to it first. Then the only difference
 | Yarn | `yarn upgrade grommet-theme-hpe@9` |
 | pnpm | `pnpm update grommet-theme-hpe@9` |
 
-v9 needs Grommet 2.60.0 or later, React 16.13.1 or later, and styled-components 6. Only the Grommet requirement is new: 8.3 needed 2.59.0. Upgrade Grommet in the same change as the theme. With an older Grommet, `Page` adds no space above or below the page, and `PageHeader` no longer adds any either, so the header ends up against the top of the page.
-
-The theme brings in `hpe-design-tokens` v3 by itself. If your application also lists `hpe-design-tokens` in its own `package.json`, move that to v3 in the same change, so that your code and the theme read the same design tokens.
-
-> **Not settled yet:** 9.0.0 is not published. Until it is, the prerelease is on the `alpha` tag (`npm install --save-exact grommet-theme-hpe@alpha`) and is not meant for production. The requirements above are those of `9.0.0-alpha.6` and need confirming at release.
 
 ### Step 2: See what the upgrade changed
 
